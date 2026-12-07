@@ -4,9 +4,7 @@
 
 soong_namespace {
     imports: [
-        "hardware/qcom-caf/common/libqti-perfd-client",
         "hardware/xiaomi",
-        "vendor/qcom/opensource/display",
         "vendor/xiaomi/sm8250-common",
     ],
 }
@@ -1389,6 +1387,7 @@ cc_prebuilt_library_shared {
                 "libpng",
                 "libz",
                 "libpiex",
+                "libpiex_shim",
                 "libexpat",
                 "libdng_sdk2vendor",
                 "libEGL",
